@@ -1,0 +1,17 @@
+{
+  "compiler": {
+    "version": "0.8.20+commit.a1b79de6",
+    "macosX64": {
+      "url": "https://binaries.soliditylang.org/macosx-amd64/solc-macosx-amd64-v0.8.20+commit.a1b79de6",
+      "sha256": "fc329945e0068e4e955d0a7b583776dc8d25e72ab657a044618a7ce7dd0519aa"
+    }
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.4.0"
+  },
+  "comparison": {
+    "output": "evm.deployedBytecode.object",
+    "hash": "keccak256",
+    "bytes": "decoded binary"
+  }
+}

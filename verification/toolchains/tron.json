@@ -1,0 +1,42 @@
+{
+  "compiler": {
+    "version": "0.8.25+commit.77bd169f.Emscripten.clang",
+    "wasm": {
+      "url": "https://raw.githubusercontent.com/tronprotocol/solc-bin/main/wasm/soljson-v0.8.25+commit.77bd169f.js",
+      "sha256": "70a068c5b090ef1b1b2410f92713eabc459501edfebb127034a46f9448d9d244"
+    },
+    "native": {
+      "linuxX64": {
+        "url": "https://raw.githubusercontent.com/tronprotocol/solc-bin/main/linux-amd64/solc-linux-amd64-v0.8.25+commit.77bd169f",
+        "sha256": "203573476b68e657d274fffc6713214497881439039f2c74a9c64fe9e8a58ccf"
+      },
+      "macosX64": {
+        "url": "https://raw.githubusercontent.com/tronprotocol/solc-bin/main/macosx-amd64/solc-macosx-amd64-v0.8.25+commit.77bd169f",
+        "sha256": "36876c7e98c192584a99974905fc5f90c60540beb9776ee4a437f5a9d3aec707"
+      }
+    }
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.4.0"
+  },
+  "wrapper": {
+    "package": "solc",
+    "version": "0.8.26"
+  },
+  "settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "viaIR": true,
+    "metadata": {
+      "bytecodeHash": "ipfs"
+    }
+  },
+  "comparison": {
+    "runtimeField": "wallet/getcontractinfo.runtimecode",
+    "deploymentField": "wallet/getcontract.bytecode",
+    "hash": "keccak256",
+    "bytes": "decoded binary"
+  }
+}
